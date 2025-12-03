@@ -1,0 +1,9 @@
+namespace Project.WebApi.Models.RequestModels.Tags
+{
+    public class UpdateTagRequestModel
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+    }
+}
+

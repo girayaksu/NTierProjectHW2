@@ -10,3 +10,6 @@ namespace Project.Dal.Repositories.Concretes
     }
 }
 
+
+
+

@@ -13,7 +13,7 @@ builder.Services.AddFluentValidationAutoValidation();
 builder.Services.AddFluentValidationClientsideAdapters();
 builder.Services.AddValidatorsFromAssemblyContaining<Program>();
 
-builder.Services.AddDbContextService();
+builder.Services.AddDbContextService(builder.Configuration);
 builder.Services.AddRepositoryService();
 builder.Services.AddManagerService();
 builder.Services.AddDtoMapperService();

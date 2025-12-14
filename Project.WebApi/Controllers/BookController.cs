@@ -58,7 +58,7 @@ namespace Project.WebApi.Controllers
             return Ok(mesaj);
         }
 
-        [HttpDelete]
+        [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteBook(int id)
         {
             string mesaj = await _bookManager.HardDeleteAsync(id);
@@ -66,6 +66,7 @@ namespace Project.WebApi.Controllers
         }
     }
 }
+
 
 
 
